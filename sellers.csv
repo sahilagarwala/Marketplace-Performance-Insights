@@ -1,0 +1,801 @@
+seller_id,seller_name,join_date,location_state,location_city,seller_tier
+1,Seller_0001,2024-08-17 20:46:58,Gujarat,Vadodara,Silver
+2,Seller_0002,2022-05-29 01:01:42,Tamil Nadu,Coimbatore,Gold
+3,Seller_0003,2024-06-16 22:45:31,Haryana,Gurugram,Silver
+4,Seller_0004,2024-06-21 11:10:11,Odisha,Cuttack,Silver
+5,Seller_0005,2022-03-13 16:32:36,Bihar,Gaya,Gold
+6,Seller_0006,2022-06-07 03:59:33,Telangana,Hyderabad,Gold
+7,Seller_0007,2025-03-30 19:41:51,Haryana,Faridabad,Silver
+8,Seller_0008,2024-10-30 20:00:29,Uttar Pradesh,Kanpur,Gold
+9,Seller_0009,2024-08-02 21:18:00,Gujarat,Surat,Silver
+10,Seller_0010,2024-05-10 21:12:20,Madhya Pradesh,Indore,Silver
+11,Seller_0011,2023-10-19 23:00:59,Delhi,New Delhi,Silver
+12,Seller_0012,2022-02-07 19:20:02,Gujarat,Ahmedabad,Platinum
+13,Seller_0013,2023-06-29 11:48:03,Bihar,Patna,Silver
+14,Seller_0014,2022-10-16 04:24:25,Bihar,Gaya,Silver
+15,Seller_0015,2023-11-08 08:20:37,Telangana,Hyderabad,Silver
+16,Seller_0016,2024-01-22 06:43:35,Uttar Pradesh,Ghaziabad,Gold
+17,Seller_0017,2024-10-15 11:02:40,Tamil Nadu,Chennai,Silver
+18,Seller_0018,2025-05-13 17:41:29,Telangana,Hyderabad,Silver
+19,Seller_0019,2022-06-12 21:09:49,Telangana,Warangal,Silver
+20,Seller_0020,2024-07-17 15:32:07,Delhi,Delhi,Silver
+21,Seller_0021,2024-04-06 01:13:30,West Bengal,Kolkata,Silver
+22,Seller_0022,2024-08-29 22:42:53,Uttar Pradesh,Kanpur,Gold
+23,Seller_0023,2022-04-26 02:26:30,Maharashtra,Nagpur,Silver
+24,Seller_0024,2024-07-13 20:56:31,Telangana,Hyderabad,Silver
+25,Seller_0025,2024-07-31 16:20:32,Punjab,Ludhiana,Gold
+26,Seller_0026,2024-03-07 18:35:29,Kerala,Thiruvananthapuram,Silver
+27,Seller_0027,2025-01-21 22:55:46,West Bengal,Durgapur,Silver
+28,Seller_0028,2023-09-12 06:33:52,Maharashtra,Nagpur,Platinum
+29,Seller_0029,2024-07-17 10:57:17,Punjab,Ludhiana,Silver
+30,Seller_0030,2025-02-14 04:50:16,Uttar Pradesh,Ghaziabad,Silver
+31,Seller_0031,2023-06-01 04:50:47,Karnataka,Mysuru,Silver
+32,Seller_0032,2023-07-19 00:07:29,Punjab,Jalandhar,Silver
+33,Seller_0033,2023-02-26 10:54:36,Madhya Pradesh,Gwalior,Silver
+34,Seller_0034,2023-01-28 02:22:30,West Bengal,Howrah,Silver
+35,Seller_0035,2023-12-15 15:27:49,Haryana,Faridabad,Silver
+36,Seller_0036,2024-09-23 21:33:09,Punjab,Jalandhar,Silver
+37,Seller_0037,2025-01-20 00:18:50,Rajasthan,Jodhpur,Platinum
+38,Seller_0038,2024-02-08 05:15:25,Karnataka,Mysuru,Gold
+39,Seller_0039,2024-02-18 01:46:43,Bihar,Patna,Silver
+40,Seller_0040,2022-12-28 16:51:37,Bihar,Patna,Silver
+41,Seller_0041,2025-06-25 04:57:00,Odisha,Bhubaneswar,Gold
+42,Seller_0042,2024-02-06 23:51:08,Madhya Pradesh,Indore,Silver
+43,Seller_0043,2022-07-05 00:20:49,Punjab,Amritsar,Silver
+44,Seller_0044,2025-01-13 21:40:38,Punjab,Amritsar,Platinum
+45,Seller_0045,2024-07-03 04:55:38,Odisha,Cuttack,Silver
+46,Seller_0046,2023-05-17 06:31:33,Kerala,Kochi,Gold
+47,Seller_0047,2023-02-05 02:36:01,Kerala,Kozhikode,Platinum
+48,Seller_0048,2025-04-08 02:24:20,Odisha,Bhubaneswar,Silver
+49,Seller_0049,2022-05-07 23:32:57,Kerala,Kozhikode,Silver
+50,Seller_0050,2023-11-28 18:18:11,Delhi,New Delhi,Silver
+51,Seller_0051,2025-04-10 18:59:49,Punjab,Jalandhar,Gold
+52,Seller_0052,2022-08-21 09:57:53,Gujarat,Ahmedabad,Gold
+53,Seller_0053,2025-02-13 18:10:24,Tamil Nadu,Coimbatore,Gold
+54,Seller_0054,2024-05-07 02:16:25,Rajasthan,Jaipur,Silver
+55,Seller_0055,2022-03-14 04:59:55,Delhi,New Delhi,Gold
+56,Seller_0056,2024-07-29 13:57:42,Uttar Pradesh,Ghaziabad,Platinum
+57,Seller_0057,2023-09-30 17:16:36,Delhi,New Delhi,Gold
+58,Seller_0058,2023-07-01 14:32:09,Gujarat,Ahmedabad,Platinum
+59,Seller_0059,2024-01-17 13:49:09,Uttar Pradesh,Ghaziabad,Gold
+60,Seller_0060,2023-08-14 20:06:44,Rajasthan,Jaipur,Gold
+61,Seller_0061,2023-11-12 05:24:42,Gujarat,Surat,Silver
+62,Seller_0062,2025-05-28 16:24:24,Maharashtra,Mumbai,Silver
+63,Seller_0063,2024-03-31 03:21:02,Tamil Nadu,Coimbatore,Silver
+64,Seller_0064,2023-10-30 20:04:42,Rajasthan,Udaipur,Gold
+65,Seller_0065,2022-07-02 02:15:03,Punjab,Ludhiana,Silver
+66,Seller_0066,2022-02-06 07:42:25,Kerala,Kochi,Gold
+67,Seller_0067,2022-12-03 09:10:35,Maharashtra,Mumbai,Platinum
+68,Seller_0068,2023-02-07 13:21:48,Madhya Pradesh,Gwalior,Gold
+69,Seller_0069,2023-03-13 18:54:48,Rajasthan,Jaipur,Silver
+70,Seller_0070,2025-06-22 19:08:36,Madhya Pradesh,Indore,Silver
+71,Seller_0071,2024-08-08 12:34:14,Uttar Pradesh,Lucknow,Silver
+72,Seller_0072,2023-06-21 14:11:21,Maharashtra,Nagpur,Gold
+73,Seller_0073,2023-02-10 17:34:36,Tamil Nadu,Chennai,Gold
+74,Seller_0074,2025-06-26 22:17:52,Punjab,Jalandhar,Platinum
+75,Seller_0075,2023-09-15 09:34:17,Odisha,Bhubaneswar,Silver
+76,Seller_0076,2023-02-09 13:38:35,Punjab,Ludhiana,Platinum
+77,Seller_0077,2024-11-05 12:14:53,Gujarat,Surat,Gold
+78,Seller_0078,2024-07-29 09:42:17,Punjab,Jalandhar,Silver
+79,Seller_0079,2024-02-24 17:30:21,Haryana,Gurugram,Gold
+80,Seller_0080,2024-02-21 05:53:03,Telangana,Hyderabad,Silver
+81,Seller_0081,2023-05-19 03:16:17,Odisha,Cuttack,Silver
+82,Seller_0082,2023-05-14 18:16:27,Delhi,New Delhi,Gold
+83,Seller_0083,2024-11-16 05:42:13,Kerala,Kozhikode,Silver
+84,Seller_0084,2024-08-16 14:15:06,Karnataka,Bengaluru,Gold
+85,Seller_0085,2024-10-06 01:15:30,Tamil Nadu,Chennai,Gold
+86,Seller_0086,2023-04-13 09:08:51,Maharashtra,Pune,Silver
+87,Seller_0087,2024-11-09 05:11:14,Telangana,Warangal,Silver
+88,Seller_0088,2022-10-13 19:40:12,Tamil Nadu,Madurai,Silver
+89,Seller_0089,2023-12-12 15:19:48,Maharashtra,Nashik,Silver
+90,Seller_0090,2025-05-06 19:52:42,Kerala,Kozhikode,Silver
+91,Seller_0091,2023-01-06 00:43:19,West Bengal,Kolkata,Silver
+92,Seller_0092,2023-08-16 16:21:19,West Bengal,Durgapur,Silver
+93,Seller_0093,2023-04-06 11:59:31,Madhya Pradesh,Indore,Silver
+94,Seller_0094,2022-01-15 17:01:36,Tamil Nadu,Coimbatore,Silver
+95,Seller_0095,2022-05-19 08:05:14,West Bengal,Kolkata,Gold
+96,Seller_0096,2024-02-28 23:41:26,Haryana,Faridabad,Gold
+97,Seller_0097,2024-04-07 21:47:19,Odisha,Cuttack,Silver
+98,Seller_0098,2022-07-14 02:24:34,Maharashtra,Nashik,Silver
+99,Seller_0099,2023-08-10 22:03:33,Madhya Pradesh,Indore,Platinum
+100,Seller_0100,2022-12-29 21:42:57,Punjab,Amritsar,Gold
+101,Seller_0101,2024-12-12 04:42:30,Maharashtra,Nashik,Platinum
+102,Seller_0102,2023-01-04 21:47:26,Madhya Pradesh,Indore,Gold
+103,Seller_0103,2024-04-04 12:59:03,Kerala,Kochi,Silver
+104,Seller_0104,2023-05-13 03:59:17,Tamil Nadu,Chennai,Silver
+105,Seller_0105,2023-11-19 02:24:04,Kerala,Kozhikode,Silver
+106,Seller_0106,2024-01-16 21:35:51,Odisha,Cuttack,Silver
+107,Seller_0107,2024-09-16 19:01:13,Odisha,Bhubaneswar,Silver
+108,Seller_0108,2023-03-04 03:35:10,Telangana,Hyderabad,Silver
+109,Seller_0109,2023-09-02 15:34:43,Kerala,Kochi,Silver
+110,Seller_0110,2022-10-14 12:34:26,Gujarat,Ahmedabad,Gold
+111,Seller_0111,2022-03-08 00:16:34,Punjab,Ludhiana,Gold
+112,Seller_0112,2024-09-29 22:40:42,Rajasthan,Jaipur,Silver
+113,Seller_0113,2022-05-13 02:56:16,Kerala,Kochi,Gold
+114,Seller_0114,2024-05-31 16:14:50,Telangana,Hyderabad,Silver
+115,Seller_0115,2022-06-03 17:54:52,Uttar Pradesh,Noida,Gold
+116,Seller_0116,2024-12-16 21:28:01,Haryana,Panipat,Silver
+117,Seller_0117,2024-11-05 13:14:01,Maharashtra,Mumbai,Platinum
+118,Seller_0118,2022-09-30 18:36:49,Odisha,Cuttack,Gold
+119,Seller_0119,2023-10-01 16:33:56,Uttar Pradesh,Noida,Silver
+120,Seller_0120,2022-02-01 12:04:24,Telangana,Hyderabad,Silver
+121,Seller_0121,2023-09-21 05:27:36,Madhya Pradesh,Bhopal,Silver
+122,Seller_0122,2023-01-23 06:01:11,Rajasthan,Jodhpur,Silver
+123,Seller_0123,2023-04-15 04:52:32,Punjab,Ludhiana,Silver
+124,Seller_0124,2022-11-22 06:45:20,Punjab,Amritsar,Gold
+125,Seller_0125,2024-05-16 05:29:32,Punjab,Amritsar,Silver
+126,Seller_0126,2022-02-14 20:35:54,Haryana,Faridabad,Gold
+127,Seller_0127,2022-08-14 11:43:35,Rajasthan,Udaipur,Platinum
+128,Seller_0128,2025-01-07 15:34:48,Haryana,Panipat,Silver
+129,Seller_0129,2023-10-30 18:40:34,Odisha,Bhubaneswar,Silver
+130,Seller_0130,2022-11-25 04:52:18,Haryana,Gurugram,Silver
+131,Seller_0131,2024-01-29 20:15:45,Karnataka,Mangaluru,Gold
+132,Seller_0132,2024-06-22 00:44:20,Rajasthan,Jaipur,Silver
+133,Seller_0133,2022-04-27 06:59:55,Gujarat,Surat,Platinum
+134,Seller_0134,2022-12-24 17:43:07,Rajasthan,Jaipur,Gold
+135,Seller_0135,2025-01-05 20:11:09,Telangana,Warangal,Silver
+136,Seller_0136,2022-09-19 04:02:45,Karnataka,Mangaluru,Silver
+137,Seller_0137,2023-04-10 11:31:23,Punjab,Ludhiana,Gold
+138,Seller_0138,2024-05-06 04:54:42,Telangana,Hyderabad,Gold
+139,Seller_0139,2022-04-15 05:17:24,Telangana,Hyderabad,Silver
+140,Seller_0140,2023-07-04 23:21:30,Odisha,Cuttack,Silver
+141,Seller_0141,2025-05-07 19:29:52,Bihar,Patna,Gold
+142,Seller_0142,2023-08-11 12:10:36,Delhi,New Delhi,Silver
+143,Seller_0143,2023-03-12 15:19:44,Karnataka,Mysuru,Platinum
+144,Seller_0144,2023-09-26 04:15:05,Telangana,Hyderabad,Silver
+145,Seller_0145,2022-06-02 03:00:08,Delhi,New Delhi,Silver
+146,Seller_0146,2023-02-27 19:47:02,Delhi,New Delhi,Gold
+147,Seller_0147,2024-11-24 20:41:20,Karnataka,Bengaluru,Silver
+148,Seller_0148,2025-04-18 05:56:27,Bihar,Patna,Silver
+149,Seller_0149,2023-06-14 11:04:29,Uttar Pradesh,Noida,Silver
+150,Seller_0150,2024-10-24 13:12:47,Madhya Pradesh,Bhopal,Silver
+151,Seller_0151,2023-02-22 04:32:18,Gujarat,Vadodara,Gold
+152,Seller_0152,2023-11-01 20:09:43,Madhya Pradesh,Gwalior,Silver
+153,Seller_0153,2023-11-25 10:15:58,Rajasthan,Jaipur,Silver
+154,Seller_0154,2025-06-12 05:22:28,Punjab,Ludhiana,Gold
+155,Seller_0155,2023-03-26 04:10:56,Gujarat,Vadodara,Gold
+156,Seller_0156,2022-05-06 22:25:26,Rajasthan,Udaipur,Silver
+157,Seller_0157,2022-09-24 02:45:56,Telangana,Warangal,Silver
+158,Seller_0158,2022-08-26 10:39:49,Punjab,Ludhiana,Platinum
+159,Seller_0159,2023-09-01 00:50:23,Maharashtra,Mumbai,Gold
+160,Seller_0160,2022-09-28 16:54:29,Karnataka,Mangaluru,Silver
+161,Seller_0161,2023-08-11 21:55:19,Gujarat,Ahmedabad,Silver
+162,Seller_0162,2024-10-24 18:11:36,Gujarat,Surat,Silver
+163,Seller_0163,2024-12-12 23:15:23,Kerala,Kozhikode,Gold
+164,Seller_0164,2022-05-03 06:13:34,Telangana,Hyderabad,Gold
+165,Seller_0165,2022-10-10 02:47:22,Uttar Pradesh,Kanpur,Gold
+166,Seller_0166,2024-07-29 10:04:09,Delhi,New Delhi,Gold
+167,Seller_0167,2024-10-08 09:29:12,Punjab,Ludhiana,Gold
+168,Seller_0168,2022-11-23 01:35:40,Telangana,Hyderabad,Silver
+169,Seller_0169,2023-11-11 09:55:37,West Bengal,Howrah,Silver
+170,Seller_0170,2023-02-11 11:19:10,Bihar,Gaya,Silver
+171,Seller_0171,2023-10-05 00:43:11,Delhi,New Delhi,Silver
+172,Seller_0172,2024-06-17 12:31:05,Karnataka,Bengaluru,Gold
+173,Seller_0173,2024-08-02 09:52:06,Delhi,New Delhi,Silver
+174,Seller_0174,2025-04-24 05:16:06,Uttar Pradesh,Noida,Silver
+175,Seller_0175,2025-05-05 17:08:41,Odisha,Bhubaneswar,Silver
+176,Seller_0176,2022-09-28 16:24:52,Kerala,Thiruvananthapuram,Silver
+177,Seller_0177,2022-08-10 17:07:33,Delhi,New Delhi,Silver
+178,Seller_0178,2023-04-05 05:43:21,Karnataka,Mangaluru,Silver
+179,Seller_0179,2022-01-18 15:21:42,Uttar Pradesh,Lucknow,Gold
+180,Seller_0180,2022-05-15 00:25:49,Madhya Pradesh,Bhopal,Silver
+181,Seller_0181,2023-05-09 03:20:20,Gujarat,Surat,Gold
+182,Seller_0182,2023-09-03 03:03:34,Odisha,Bhubaneswar,Silver
+183,Seller_0183,2024-03-11 06:51:52,Kerala,Kochi,Silver
+184,Seller_0184,2022-09-11 11:22:26,Gujarat,Surat,Silver
+185,Seller_0185,2024-06-21 01:15:27,Bihar,Gaya,Silver
+186,Seller_0186,2024-12-06 08:41:43,Rajasthan,Jodhpur,Gold
+187,Seller_0187,2022-04-25 17:50:41,Odisha,Cuttack,Silver
+188,Seller_0188,2024-02-11 03:19:22,Odisha,Bhubaneswar,Silver
+189,Seller_0189,2022-12-03 08:44:06,Madhya Pradesh,Indore,Gold
+190,Seller_0190,2023-12-02 12:13:16,Madhya Pradesh,Indore,Silver
+191,Seller_0191,2022-09-29 15:03:45,Punjab,Amritsar,Silver
+192,Seller_0192,2024-06-28 07:59:25,Haryana,Faridabad,Gold
+193,Seller_0193,2025-03-20 18:48:19,Delhi,Delhi,Gold
+194,Seller_0194,2022-02-09 17:43:02,Odisha,Bhubaneswar,Silver
+195,Seller_0195,2024-05-27 01:44:02,Gujarat,Vadodara,Platinum
+196,Seller_0196,2022-11-25 02:40:17,Karnataka,Mysuru,Gold
+197,Seller_0197,2025-01-20 05:29:30,Tamil Nadu,Chennai,Silver
+198,Seller_0198,2024-03-27 00:25:13,Haryana,Faridabad,Gold
+199,Seller_0199,2024-08-29 16:03:50,Tamil Nadu,Chennai,Silver
+200,Seller_0200,2022-10-14 05:07:28,Kerala,Thiruvananthapuram,Silver
+201,Seller_0201,2025-06-05 01:49:01,Uttar Pradesh,Noida,Silver
+202,Seller_0202,2022-05-06 06:20:14,Gujarat,Vadodara,Silver
+203,Seller_0203,2024-11-07 07:02:47,Gujarat,Ahmedabad,Gold
+204,Seller_0204,2023-07-14 16:18:42,Haryana,Gurugram,Silver
+205,Seller_0205,2023-09-05 00:39:08,Odisha,Cuttack,Gold
+206,Seller_0206,2023-12-20 11:20:01,Bihar,Patna,Gold
+207,Seller_0207,2023-05-13 00:29:54,Haryana,Panipat,Silver
+208,Seller_0208,2023-03-13 21:24:52,Tamil Nadu,Madurai,Gold
+209,Seller_0209,2022-06-25 14:02:01,Haryana,Panipat,Silver
+210,Seller_0210,2022-10-27 02:17:26,Gujarat,Ahmedabad,Silver
+211,Seller_0211,2022-05-22 23:44:43,Bihar,Patna,Gold
+212,Seller_0212,2023-05-09 12:16:38,Delhi,Delhi,Silver
+213,Seller_0213,2022-05-19 16:59:58,West Bengal,Howrah,Silver
+214,Seller_0214,2025-02-03 18:20:39,Punjab,Jalandhar,Silver
+215,Seller_0215,2023-02-14 16:14:40,Maharashtra,Nagpur,Silver
+216,Seller_0216,2022-12-22 12:03:15,Madhya Pradesh,Gwalior,Silver
+217,Seller_0217,2023-04-16 21:55:40,Haryana,Faridabad,Silver
+218,Seller_0218,2022-09-26 16:37:41,Kerala,Thiruvananthapuram,Platinum
+219,Seller_0219,2022-11-07 19:31:36,Rajasthan,Udaipur,Silver
+220,Seller_0220,2024-08-07 18:03:56,Uttar Pradesh,Noida,Silver
+221,Seller_0221,2022-02-14 07:27:13,West Bengal,Howrah,Silver
+222,Seller_0222,2024-09-29 13:29:04,Punjab,Amritsar,Silver
+223,Seller_0223,2023-06-30 16:57:51,Punjab,Amritsar,Platinum
+224,Seller_0224,2024-10-19 09:27:08,Punjab,Jalandhar,Gold
+225,Seller_0225,2025-01-04 06:03:21,Punjab,Jalandhar,Gold
+226,Seller_0226,2022-03-24 18:52:27,Tamil Nadu,Madurai,Silver
+227,Seller_0227,2023-12-08 08:34:05,Kerala,Kozhikode,Silver
+228,Seller_0228,2023-07-14 13:01:53,Kerala,Thiruvananthapuram,Silver
+229,Seller_0229,2025-04-27 23:16:06,Bihar,Gaya,Gold
+230,Seller_0230,2025-04-30 01:26:58,Madhya Pradesh,Bhopal,Silver
+231,Seller_0231,2024-12-09 07:26:25,Gujarat,Surat,Silver
+232,Seller_0232,2024-11-23 07:24:13,Punjab,Ludhiana,Platinum
+233,Seller_0233,2022-01-12 19:22:34,Rajasthan,Jodhpur,Silver
+234,Seller_0234,2023-03-22 14:20:01,Gujarat,Surat,Silver
+235,Seller_0235,2022-03-19 22:20:15,Kerala,Kozhikode,Silver
+236,Seller_0236,2024-05-21 13:57:54,Karnataka,Mysuru,Platinum
+237,Seller_0237,2023-01-10 07:17:14,Karnataka,Mangaluru,Silver
+238,Seller_0238,2023-04-17 12:33:49,Rajasthan,Jaipur,Gold
+239,Seller_0239,2022-12-13 01:46:27,Bihar,Patna,Gold
+240,Seller_0240,2024-12-01 11:33:48,Kerala,Kochi,Silver
+241,Seller_0241,2024-05-04 10:26:05,Rajasthan,Udaipur,Gold
+242,Seller_0242,2022-11-12 11:59:57,Tamil Nadu,Chennai,Silver
+243,Seller_0243,2023-07-08 01:23:00,Haryana,Faridabad,Silver
+244,Seller_0244,2023-07-03 08:52:59,Rajasthan,Jaipur,Gold
+245,Seller_0245,2022-05-05 13:08:08,Delhi,Delhi,Gold
+246,Seller_0246,2024-06-26 13:41:35,Gujarat,Ahmedabad,Gold
+247,Seller_0247,2024-12-14 01:33:31,West Bengal,Howrah,Silver
+248,Seller_0248,2024-02-02 05:32:30,Telangana,Warangal,Silver
+249,Seller_0249,2025-03-03 14:55:52,Bihar,Patna,Silver
+250,Seller_0250,2024-06-27 09:02:01,Rajasthan,Udaipur,Silver
+251,Seller_0251,2023-07-27 12:03:36,Kerala,Kochi,Silver
+252,Seller_0252,2025-04-01 14:34:38,Uttar Pradesh,Noida,Silver
+253,Seller_0253,2024-01-21 23:21:10,Karnataka,Mangaluru,Silver
+254,Seller_0254,2025-01-24 10:26:27,Delhi,New Delhi,Silver
+255,Seller_0255,2024-07-25 03:48:20,Madhya Pradesh,Gwalior,Silver
+256,Seller_0256,2023-11-04 04:08:32,Punjab,Jalandhar,Silver
+257,Seller_0257,2024-09-22 13:19:25,Telangana,Hyderabad,Gold
+258,Seller_0258,2022-06-16 08:22:08,Odisha,Bhubaneswar,Silver
+259,Seller_0259,2024-04-11 08:38:26,Bihar,Patna,Platinum
+260,Seller_0260,2023-06-25 10:59:25,West Bengal,Durgapur,Gold
+261,Seller_0261,2024-02-23 01:55:03,Telangana,Warangal,Silver
+262,Seller_0262,2022-10-25 17:08:45,Rajasthan,Jodhpur,Gold
+263,Seller_0263,2023-03-27 23:06:25,Tamil Nadu,Madurai,Silver
+264,Seller_0264,2024-01-19 13:01:55,Karnataka,Mysuru,Silver
+265,Seller_0265,2024-01-09 13:59:25,Kerala,Kochi,Silver
+266,Seller_0266,2023-06-24 00:26:00,Karnataka,Mangaluru,Silver
+267,Seller_0267,2024-06-07 12:25:36,Madhya Pradesh,Gwalior,Silver
+268,Seller_0268,2022-07-23 06:29:08,Tamil Nadu,Madurai,Silver
+269,Seller_0269,2024-08-01 02:56:45,Punjab,Ludhiana,Gold
+270,Seller_0270,2023-11-20 12:30:06,Kerala,Thiruvananthapuram,Gold
+271,Seller_0271,2024-12-05 22:06:00,Gujarat,Ahmedabad,Silver
+272,Seller_0272,2024-02-21 07:49:34,Maharashtra,Pune,Gold
+273,Seller_0273,2023-04-09 15:07:28,Delhi,New Delhi,Silver
+274,Seller_0274,2024-04-06 16:31:52,Karnataka,Mangaluru,Silver
+275,Seller_0275,2025-03-09 02:03:03,Uttar Pradesh,Lucknow,Gold
+276,Seller_0276,2024-07-29 07:18:18,Karnataka,Bengaluru,Silver
+277,Seller_0277,2023-09-12 10:46:17,Telangana,Warangal,Silver
+278,Seller_0278,2024-04-12 02:47:00,Karnataka,Mysuru,Silver
+279,Seller_0279,2022-09-11 06:35:40,Bihar,Patna,Silver
+280,Seller_0280,2023-03-23 12:43:16,Karnataka,Mysuru,Platinum
+281,Seller_0281,2023-07-18 06:08:05,Maharashtra,Mumbai,Silver
+282,Seller_0282,2023-11-07 02:10:46,Maharashtra,Pune,Platinum
+283,Seller_0283,2022-07-24 17:19:51,Punjab,Ludhiana,Silver
+284,Seller_0284,2023-04-03 06:48:30,West Bengal,Kolkata,Silver
+285,Seller_0285,2022-12-26 12:08:13,Gujarat,Ahmedabad,Silver
+286,Seller_0286,2022-12-17 09:07:35,Uttar Pradesh,Ghaziabad,Gold
+287,Seller_0287,2024-09-04 08:56:44,Karnataka,Mysuru,Silver
+288,Seller_0288,2024-10-12 19:47:45,Karnataka,Mysuru,Gold
+289,Seller_0289,2023-06-21 01:44:56,Delhi,Delhi,Gold
+290,Seller_0290,2025-05-08 00:18:14,Kerala,Kochi,Silver
+291,Seller_0291,2025-01-19 10:28:03,Maharashtra,Pune,Platinum
+292,Seller_0292,2022-05-04 14:24:03,Uttar Pradesh,Noida,Gold
+293,Seller_0293,2023-10-05 08:11:38,Punjab,Ludhiana,Gold
+294,Seller_0294,2022-09-18 01:44:51,Madhya Pradesh,Gwalior,Silver
+295,Seller_0295,2025-06-12 22:46:52,West Bengal,Kolkata,Silver
+296,Seller_0296,2025-05-10 04:36:14,Gujarat,Surat,Silver
+297,Seller_0297,2023-08-11 12:51:01,Tamil Nadu,Chennai,Silver
+298,Seller_0298,2023-11-27 06:53:40,Gujarat,Vadodara,Silver
+299,Seller_0299,2024-06-20 20:52:02,Bihar,Patna,Gold
+300,Seller_0300,2023-09-23 17:59:08,Telangana,Warangal,Silver
+301,Seller_0301,2023-08-16 12:53:29,Bihar,Patna,Silver
+302,Seller_0302,2024-02-20 05:17:30,Karnataka,Mysuru,Platinum
+303,Seller_0303,2024-10-05 00:37:53,Odisha,Bhubaneswar,Gold
+304,Seller_0304,2023-03-28 21:31:36,West Bengal,Durgapur,Silver
+305,Seller_0305,2022-03-28 07:23:05,Telangana,Warangal,Gold
+306,Seller_0306,2022-09-30 12:12:24,Uttar Pradesh,Lucknow,Silver
+307,Seller_0307,2024-09-09 18:50:33,Tamil Nadu,Chennai,Silver
+308,Seller_0308,2023-11-13 07:32:07,Maharashtra,Pune,Gold
+309,Seller_0309,2022-11-13 21:58:29,West Bengal,Kolkata,Silver
+310,Seller_0310,2024-08-28 07:53:40,West Bengal,Kolkata,Silver
+311,Seller_0311,2022-08-26 12:16:53,Bihar,Patna,Silver
+312,Seller_0312,2022-01-18 12:42:22,Odisha,Bhubaneswar,Silver
+313,Seller_0313,2023-03-13 17:58:08,Karnataka,Mangaluru,Silver
+314,Seller_0314,2024-06-26 17:27:36,Rajasthan,Jodhpur,Silver
+315,Seller_0315,2024-12-04 21:13:06,Punjab,Jalandhar,Gold
+316,Seller_0316,2022-06-25 04:22:43,Bihar,Gaya,Gold
+317,Seller_0317,2025-05-29 07:44:48,West Bengal,Howrah,Silver
+318,Seller_0318,2024-05-27 03:36:28,Haryana,Faridabad,Silver
+319,Seller_0319,2023-05-24 16:53:14,Delhi,Delhi,Silver
+320,Seller_0320,2024-11-21 22:42:49,Tamil Nadu,Madurai,Silver
+321,Seller_0321,2024-01-28 23:28:34,Punjab,Amritsar,Gold
+322,Seller_0322,2023-02-14 12:53:05,Bihar,Gaya,Silver
+323,Seller_0323,2025-01-20 07:35:45,Tamil Nadu,Coimbatore,Silver
+324,Seller_0324,2023-02-28 13:29:33,Delhi,New Delhi,Gold
+325,Seller_0325,2025-01-20 07:21:38,Madhya Pradesh,Indore,Gold
+326,Seller_0326,2022-06-15 16:34:39,Delhi,Delhi,Gold
+327,Seller_0327,2022-10-10 21:06:45,Odisha,Bhubaneswar,Silver
+328,Seller_0328,2022-09-09 21:53:59,Delhi,Delhi,Silver
+329,Seller_0329,2022-10-12 13:30:22,Tamil Nadu,Madurai,Silver
+330,Seller_0330,2022-06-29 17:03:20,Gujarat,Vadodara,Silver
+331,Seller_0331,2024-09-17 07:12:03,Tamil Nadu,Madurai,Gold
+332,Seller_0332,2024-05-24 05:09:33,Rajasthan,Jodhpur,Gold
+333,Seller_0333,2024-03-25 02:18:12,Karnataka,Mangaluru,Gold
+334,Seller_0334,2024-09-17 19:54:50,Telangana,Warangal,Gold
+335,Seller_0335,2022-05-03 07:55:20,Gujarat,Vadodara,Silver
+336,Seller_0336,2024-03-14 19:17:11,Maharashtra,Nagpur,Gold
+337,Seller_0337,2024-02-15 11:34:26,Telangana,Warangal,Silver
+338,Seller_0338,2025-02-15 07:36:26,Karnataka,Bengaluru,Silver
+339,Seller_0339,2022-08-13 10:30:51,Bihar,Gaya,Silver
+340,Seller_0340,2023-01-30 01:04:28,Punjab,Amritsar,Silver
+341,Seller_0341,2023-11-15 10:06:00,Rajasthan,Udaipur,Silver
+342,Seller_0342,2023-10-15 12:42:42,Rajasthan,Jodhpur,Platinum
+343,Seller_0343,2024-06-21 07:34:48,Maharashtra,Nagpur,Silver
+344,Seller_0344,2023-02-24 17:31:13,Gujarat,Vadodara,Silver
+345,Seller_0345,2024-07-02 13:21:15,Odisha,Cuttack,Silver
+346,Seller_0346,2022-07-27 09:49:29,Kerala,Kochi,Gold
+347,Seller_0347,2024-04-02 18:32:46,Madhya Pradesh,Gwalior,Silver
+348,Seller_0348,2025-06-13 15:11:20,Delhi,New Delhi,Gold
+349,Seller_0349,2024-09-01 16:29:56,Gujarat,Surat,Silver
+350,Seller_0350,2024-03-29 08:42:50,Punjab,Jalandhar,Gold
+351,Seller_0351,2025-05-02 05:50:50,Madhya Pradesh,Bhopal,Silver
+352,Seller_0352,2022-01-08 00:10:09,Rajasthan,Jaipur,Gold
+353,Seller_0353,2022-04-20 12:32:23,Tamil Nadu,Madurai,Gold
+354,Seller_0354,2022-05-12 16:29:47,Punjab,Amritsar,Silver
+355,Seller_0355,2022-09-10 15:13:41,Karnataka,Mysuru,Silver
+356,Seller_0356,2023-04-30 20:42:47,Maharashtra,Pune,Silver
+357,Seller_0357,2023-02-13 08:02:02,Karnataka,Bengaluru,Silver
+358,Seller_0358,2022-08-21 03:39:48,Kerala,Kochi,Silver
+359,Seller_0359,2024-05-21 14:22:39,Punjab,Ludhiana,Gold
+360,Seller_0360,2022-03-09 05:37:21,Uttar Pradesh,Ghaziabad,Silver
+361,Seller_0361,2024-07-10 22:29:25,Uttar Pradesh,Lucknow,Silver
+362,Seller_0362,2025-05-08 23:09:24,Bihar,Gaya,Silver
+363,Seller_0363,2022-03-13 05:52:59,Gujarat,Surat,Silver
+364,Seller_0364,2024-02-21 09:19:43,Rajasthan,Jodhpur,Gold
+365,Seller_0365,2024-08-26 08:28:11,Rajasthan,Jaipur,Silver
+366,Seller_0366,2023-11-09 14:14:28,Delhi,New Delhi,Gold
+367,Seller_0367,2025-02-03 16:22:36,Delhi,Delhi,Gold
+368,Seller_0368,2023-01-06 16:26:56,Delhi,New Delhi,Gold
+369,Seller_0369,2023-01-29 00:32:44,Tamil Nadu,Madurai,Gold
+370,Seller_0370,2023-08-12 09:35:27,Telangana,Warangal,Silver
+371,Seller_0371,2024-03-10 07:01:17,West Bengal,Howrah,Platinum
+372,Seller_0372,2022-01-14 02:37:38,Telangana,Hyderabad,Silver
+373,Seller_0373,2023-08-29 12:27:37,Karnataka,Bengaluru,Silver
+374,Seller_0374,2023-03-15 09:24:18,Telangana,Warangal,Gold
+375,Seller_0375,2022-07-21 18:49:27,Tamil Nadu,Madurai,Platinum
+376,Seller_0376,2022-10-19 09:38:47,Bihar,Gaya,Gold
+377,Seller_0377,2024-12-18 00:01:37,Karnataka,Bengaluru,Silver
+378,Seller_0378,2023-09-15 19:33:59,Telangana,Hyderabad,Silver
+379,Seller_0379,2022-06-10 15:52:58,Tamil Nadu,Coimbatore,Platinum
+380,Seller_0380,2024-10-28 03:13:16,West Bengal,Howrah,Silver
+381,Seller_0381,2024-04-26 11:30:52,Telangana,Warangal,Gold
+382,Seller_0382,2024-01-24 14:28:48,Tamil Nadu,Coimbatore,Gold
+383,Seller_0383,2022-06-30 10:44:21,Kerala,Kozhikode,Silver
+384,Seller_0384,2024-11-22 20:32:23,Delhi,Delhi,Silver
+385,Seller_0385,2024-03-15 02:44:34,Kerala,Kozhikode,Silver
+386,Seller_0386,2025-04-28 11:13:19,Rajasthan,Jaipur,Silver
+387,Seller_0387,2022-04-20 10:53:27,Delhi,Delhi,Gold
+388,Seller_0388,2022-12-06 14:34:08,Rajasthan,Jaipur,Silver
+389,Seller_0389,2022-02-24 05:12:26,Haryana,Gurugram,Gold
+390,Seller_0390,2025-03-16 09:19:54,Maharashtra,Mumbai,Silver
+391,Seller_0391,2022-07-26 07:15:59,Kerala,Kochi,Platinum
+392,Seller_0392,2024-11-03 02:30:00,Maharashtra,Pune,Silver
+393,Seller_0393,2024-12-05 05:05:16,Maharashtra,Mumbai,Silver
+394,Seller_0394,2025-05-03 13:32:26,West Bengal,Howrah,Silver
+395,Seller_0395,2024-09-18 05:22:52,Delhi,Delhi,Gold
+396,Seller_0396,2023-05-11 16:24:56,Haryana,Panipat,Gold
+397,Seller_0397,2025-03-31 02:38:44,Rajasthan,Udaipur,Gold
+398,Seller_0398,2025-04-02 14:48:09,Tamil Nadu,Madurai,Silver
+399,Seller_0399,2023-08-24 16:52:51,Karnataka,Mysuru,Silver
+400,Seller_0400,2025-05-20 20:46:54,Tamil Nadu,Coimbatore,Silver
+401,Seller_0401,2023-07-26 04:59:06,Karnataka,Mysuru,Silver
+402,Seller_0402,2022-05-16 01:04:37,Kerala,Kozhikode,Silver
+403,Seller_0403,2022-03-27 13:52:59,Uttar Pradesh,Ghaziabad,Platinum
+404,Seller_0404,2022-04-28 01:44:38,Tamil Nadu,Madurai,Platinum
+405,Seller_0405,2022-11-26 22:24:04,Telangana,Hyderabad,Platinum
+406,Seller_0406,2022-10-19 20:04:58,Telangana,Hyderabad,Gold
+407,Seller_0407,2025-03-29 20:44:28,Gujarat,Vadodara,Silver
+408,Seller_0408,2022-07-22 09:27:58,Delhi,New Delhi,Silver
+409,Seller_0409,2023-10-24 23:30:30,Karnataka,Mangaluru,Silver
+410,Seller_0410,2022-09-13 18:25:45,Karnataka,Bengaluru,Gold
+411,Seller_0411,2022-07-12 08:55:37,Punjab,Jalandhar,Silver
+412,Seller_0412,2023-01-06 04:31:27,Bihar,Gaya,Silver
+413,Seller_0413,2025-01-29 09:20:42,Delhi,Delhi,Silver
+414,Seller_0414,2023-05-06 21:31:32,West Bengal,Durgapur,Silver
+415,Seller_0415,2025-05-15 17:45:01,Gujarat,Vadodara,Gold
+416,Seller_0416,2022-05-02 20:31:34,West Bengal,Howrah,Gold
+417,Seller_0417,2022-08-13 04:31:26,Kerala,Thiruvananthapuram,Silver
+418,Seller_0418,2022-02-25 16:20:33,Kerala,Kochi,Platinum
+419,Seller_0419,2022-09-29 18:24:35,West Bengal,Howrah,Gold
+420,Seller_0420,2025-05-24 08:42:41,West Bengal,Howrah,Silver
+421,Seller_0421,2024-09-03 00:29:01,Haryana,Panipat,Silver
+422,Seller_0422,2022-11-26 20:49:16,Delhi,Delhi,Silver
+423,Seller_0423,2023-01-07 05:21:32,West Bengal,Kolkata,Silver
+424,Seller_0424,2023-03-08 21:35:07,Telangana,Warangal,Platinum
+425,Seller_0425,2022-11-14 10:38:30,Bihar,Patna,Silver
+426,Seller_0426,2022-10-08 00:16:01,Bihar,Patna,Gold
+427,Seller_0427,2022-10-15 17:31:11,Maharashtra,Nashik,Silver
+428,Seller_0428,2024-12-09 15:41:00,Uttar Pradesh,Noida,Silver
+429,Seller_0429,2025-02-26 03:08:29,Kerala,Kozhikode,Silver
+430,Seller_0430,2023-11-24 15:24:10,Karnataka,Bengaluru,Silver
+431,Seller_0431,2023-09-11 04:56:16,Punjab,Ludhiana,Silver
+432,Seller_0432,2022-12-05 16:51:28,Odisha,Cuttack,Platinum
+433,Seller_0433,2025-01-03 06:59:51,Karnataka,Mysuru,Silver
+434,Seller_0434,2023-05-03 08:07:58,Uttar Pradesh,Noida,Gold
+435,Seller_0435,2022-03-26 06:38:25,Punjab,Jalandhar,Silver
+436,Seller_0436,2023-03-24 16:13:47,Haryana,Gurugram,Silver
+437,Seller_0437,2023-03-27 23:48:15,Delhi,Delhi,Silver
+438,Seller_0438,2023-03-11 05:42:47,Tamil Nadu,Chennai,Silver
+439,Seller_0439,2022-11-04 04:19:56,Delhi,Delhi,Silver
+440,Seller_0440,2022-06-21 10:29:03,Karnataka,Mangaluru,Silver
+441,Seller_0441,2023-10-20 16:45:57,Karnataka,Bengaluru,Silver
+442,Seller_0442,2022-04-15 00:58:58,Punjab,Amritsar,Silver
+443,Seller_0443,2023-07-03 04:48:29,Punjab,Amritsar,Silver
+444,Seller_0444,2024-07-05 01:07:18,Kerala,Thiruvananthapuram,Silver
+445,Seller_0445,2023-05-13 22:14:33,Haryana,Gurugram,Platinum
+446,Seller_0446,2025-06-21 05:08:47,Kerala,Thiruvananthapuram,Gold
+447,Seller_0447,2024-05-02 14:11:39,Uttar Pradesh,Kanpur,Silver
+448,Seller_0448,2023-01-14 21:16:43,West Bengal,Durgapur,Silver
+449,Seller_0449,2025-03-01 15:07:58,Delhi,Delhi,Platinum
+450,Seller_0450,2022-07-03 20:52:52,Punjab,Ludhiana,Gold
+451,Seller_0451,2023-03-12 10:45:48,Rajasthan,Jodhpur,Silver
+452,Seller_0452,2023-01-11 15:49:41,Uttar Pradesh,Kanpur,Gold
+453,Seller_0453,2024-05-20 02:27:31,Telangana,Hyderabad,Silver
+454,Seller_0454,2022-01-20 04:11:11,Haryana,Faridabad,Silver
+455,Seller_0455,2024-11-02 15:55:15,Karnataka,Mysuru,Gold
+456,Seller_0456,2022-09-23 07:21:21,Kerala,Thiruvananthapuram,Silver
+457,Seller_0457,2023-05-03 01:20:03,Uttar Pradesh,Lucknow,Platinum
+458,Seller_0458,2024-09-06 23:12:26,Odisha,Bhubaneswar,Gold
+459,Seller_0459,2023-05-19 10:41:03,Delhi,Delhi,Silver
+460,Seller_0460,2024-10-24 14:45:36,Punjab,Amritsar,Silver
+461,Seller_0461,2024-11-09 03:14:19,Karnataka,Bengaluru,Silver
+462,Seller_0462,2022-08-30 02:59:33,Tamil Nadu,Coimbatore,Silver
+463,Seller_0463,2024-11-13 11:52:48,Odisha,Cuttack,Gold
+464,Seller_0464,2024-09-04 19:46:17,Haryana,Gurugram,Silver
+465,Seller_0465,2022-08-28 19:07:33,Uttar Pradesh,Kanpur,Silver
+466,Seller_0466,2022-04-17 00:50:08,Gujarat,Ahmedabad,Gold
+467,Seller_0467,2023-08-30 04:30:47,Karnataka,Bengaluru,Silver
+468,Seller_0468,2023-12-22 09:40:10,Delhi,New Delhi,Gold
+469,Seller_0469,2023-03-07 17:20:17,Maharashtra,Mumbai,Silver
+470,Seller_0470,2024-11-29 17:14:53,Rajasthan,Jodhpur,Platinum
+471,Seller_0471,2022-08-24 13:48:47,Madhya Pradesh,Gwalior,Silver
+472,Seller_0472,2024-09-11 09:00:30,Odisha,Cuttack,Silver
+473,Seller_0473,2022-01-07 08:32:28,West Bengal,Howrah,Silver
+474,Seller_0474,2023-02-25 11:08:59,Madhya Pradesh,Gwalior,Silver
+475,Seller_0475,2025-01-27 03:24:42,Delhi,New Delhi,Gold
+476,Seller_0476,2022-09-10 20:06:58,Telangana,Warangal,Gold
+477,Seller_0477,2022-02-02 02:32:19,Kerala,Kozhikode,Gold
+478,Seller_0478,2023-02-15 18:22:52,Telangana,Hyderabad,Silver
+479,Seller_0479,2023-03-05 02:49:47,Maharashtra,Mumbai,Silver
+480,Seller_0480,2025-05-07 05:20:06,Odisha,Cuttack,Silver
+481,Seller_0481,2022-06-05 09:38:36,West Bengal,Howrah,Silver
+482,Seller_0482,2025-01-04 18:25:14,Gujarat,Surat,Gold
+483,Seller_0483,2023-03-25 00:51:44,Maharashtra,Mumbai,Silver
+484,Seller_0484,2023-07-07 07:00:21,Odisha,Cuttack,Silver
+485,Seller_0485,2024-09-15 21:29:50,Bihar,Patna,Silver
+486,Seller_0486,2022-11-09 11:03:59,Madhya Pradesh,Bhopal,Gold
+487,Seller_0487,2024-10-11 11:00:02,Maharashtra,Pune,Gold
+488,Seller_0488,2022-05-05 17:03:06,Madhya Pradesh,Gwalior,Gold
+489,Seller_0489,2022-02-21 04:13:10,Karnataka,Mangaluru,Silver
+490,Seller_0490,2023-02-22 16:49:29,Telangana,Hyderabad,Silver
+491,Seller_0491,2022-05-14 15:14:41,Karnataka,Mysuru,Gold
+492,Seller_0492,2025-03-20 11:42:37,Rajasthan,Jaipur,Gold
+493,Seller_0493,2022-12-05 05:02:59,Bihar,Gaya,Silver
+494,Seller_0494,2024-09-17 18:58:24,West Bengal,Durgapur,Gold
+495,Seller_0495,2023-02-24 17:37:38,Gujarat,Ahmedabad,Gold
+496,Seller_0496,2023-11-22 07:51:40,Haryana,Gurugram,Gold
+497,Seller_0497,2023-06-04 22:59:52,Madhya Pradesh,Indore,Gold
+498,Seller_0498,2023-01-02 13:18:30,Gujarat,Surat,Silver
+499,Seller_0499,2023-11-06 01:10:14,Madhya Pradesh,Gwalior,Silver
+500,Seller_0500,2023-10-30 03:35:56,Delhi,New Delhi,Silver
+501,Seller_0501,2022-11-04 07:41:16,Maharashtra,Mumbai,Gold
+502,Seller_0502,2024-05-01 06:14:34,Rajasthan,Jaipur,Gold
+503,Seller_0503,2022-04-11 09:29:23,Telangana,Hyderabad,Gold
+504,Seller_0504,2024-09-15 07:00:17,Haryana,Panipat,Silver
+505,Seller_0505,2025-02-08 12:38:06,Punjab,Amritsar,Gold
+506,Seller_0506,2025-04-20 10:32:45,Madhya Pradesh,Indore,Gold
+507,Seller_0507,2023-07-16 21:49:07,Gujarat,Surat,Gold
+508,Seller_0508,2022-11-11 22:06:02,Rajasthan,Jaipur,Gold
+509,Seller_0509,2025-03-02 05:41:46,Tamil Nadu,Chennai,Gold
+510,Seller_0510,2025-04-23 04:10:42,Haryana,Faridabad,Silver
+511,Seller_0511,2023-10-27 07:20:48,Tamil Nadu,Chennai,Silver
+512,Seller_0512,2022-01-03 14:24:55,Karnataka,Mysuru,Silver
+513,Seller_0513,2023-09-15 09:01:16,Telangana,Warangal,Silver
+514,Seller_0514,2022-11-01 00:34:28,Kerala,Kozhikode,Gold
+515,Seller_0515,2022-06-12 18:38:38,Kerala,Thiruvananthapuram,Gold
+516,Seller_0516,2023-11-01 23:03:43,Punjab,Jalandhar,Silver
+517,Seller_0517,2023-11-08 13:28:04,Delhi,New Delhi,Silver
+518,Seller_0518,2023-11-04 09:04:58,Gujarat,Surat,Gold
+519,Seller_0519,2025-01-28 04:09:41,Odisha,Bhubaneswar,Silver
+520,Seller_0520,2023-05-17 18:42:26,Punjab,Jalandhar,Silver
+521,Seller_0521,2025-04-18 17:51:52,Maharashtra,Nagpur,Silver
+522,Seller_0522,2022-08-27 13:08:20,Maharashtra,Nagpur,Silver
+523,Seller_0523,2024-01-27 23:17:22,Gujarat,Ahmedabad,Silver
+524,Seller_0524,2022-06-03 07:21:36,Odisha,Bhubaneswar,Silver
+525,Seller_0525,2023-02-14 17:58:17,West Bengal,Kolkata,Silver
+526,Seller_0526,2024-08-07 10:14:19,Delhi,New Delhi,Gold
+527,Seller_0527,2022-10-09 23:45:41,Rajasthan,Jodhpur,Silver
+528,Seller_0528,2023-07-11 23:36:46,Madhya Pradesh,Gwalior,Gold
+529,Seller_0529,2025-06-26 19:36:28,Odisha,Cuttack,Silver
+530,Seller_0530,2023-10-02 05:33:22,Kerala,Thiruvananthapuram,Silver
+531,Seller_0531,2025-04-26 13:53:52,Haryana,Gurugram,Gold
+532,Seller_0532,2025-05-16 15:19:39,West Bengal,Durgapur,Silver
+533,Seller_0533,2022-01-13 10:36:01,Madhya Pradesh,Gwalior,Silver
+534,Seller_0534,2024-10-21 10:35:58,Madhya Pradesh,Gwalior,Silver
+535,Seller_0535,2022-05-19 07:36:11,West Bengal,Howrah,Gold
+536,Seller_0536,2022-08-10 16:52:31,Karnataka,Mysuru,Silver
+537,Seller_0537,2023-08-19 16:02:34,Tamil Nadu,Madurai,Silver
+538,Seller_0538,2022-05-29 22:03:39,Madhya Pradesh,Gwalior,Gold
+539,Seller_0539,2024-03-16 08:50:32,West Bengal,Durgapur,Silver
+540,Seller_0540,2025-05-21 10:50:56,Odisha,Cuttack,Gold
+541,Seller_0541,2024-11-06 00:43:58,West Bengal,Howrah,Gold
+542,Seller_0542,2024-03-15 23:45:30,Bihar,Gaya,Platinum
+543,Seller_0543,2022-02-21 08:41:17,Punjab,Jalandhar,Silver
+544,Seller_0544,2023-07-03 00:08:19,Uttar Pradesh,Kanpur,Gold
+545,Seller_0545,2024-06-06 22:03:50,Karnataka,Bengaluru,Silver
+546,Seller_0546,2022-03-02 15:53:38,Telangana,Hyderabad,Silver
+547,Seller_0547,2024-02-12 21:17:16,Uttar Pradesh,Ghaziabad,Silver
+548,Seller_0548,2022-11-07 10:26:07,Punjab,Amritsar,Gold
+549,Seller_0549,2023-10-05 03:44:43,Punjab,Jalandhar,Silver
+550,Seller_0550,2022-03-05 10:32:20,Punjab,Jalandhar,Silver
+551,Seller_0551,2022-10-05 16:23:51,Uttar Pradesh,Ghaziabad,Silver
+552,Seller_0552,2023-12-27 15:54:35,Gujarat,Ahmedabad,Gold
+553,Seller_0553,2025-02-12 09:08:18,Tamil Nadu,Coimbatore,Gold
+554,Seller_0554,2024-01-30 22:26:53,West Bengal,Kolkata,Gold
+555,Seller_0555,2025-05-07 17:42:38,Haryana,Gurugram,Silver
+556,Seller_0556,2023-09-27 22:00:56,Tamil Nadu,Chennai,Silver
+557,Seller_0557,2022-03-03 05:38:37,Kerala,Kochi,Gold
+558,Seller_0558,2025-03-17 02:00:45,Odisha,Bhubaneswar,Silver
+559,Seller_0559,2022-08-16 12:53:26,Delhi,New Delhi,Silver
+560,Seller_0560,2022-01-10 05:39:28,Gujarat,Ahmedabad,Gold
+561,Seller_0561,2023-11-05 21:28:29,Telangana,Warangal,Platinum
+562,Seller_0562,2025-04-10 19:47:47,Tamil Nadu,Coimbatore,Gold
+563,Seller_0563,2023-10-10 11:06:13,Haryana,Faridabad,Gold
+564,Seller_0564,2022-12-04 12:57:19,Maharashtra,Pune,Platinum
+565,Seller_0565,2025-02-09 14:36:40,Punjab,Ludhiana,Silver
+566,Seller_0566,2022-08-16 10:45:15,Madhya Pradesh,Gwalior,Silver
+567,Seller_0567,2022-03-26 22:50:38,Kerala,Thiruvananthapuram,Platinum
+568,Seller_0568,2024-08-25 22:17:25,Delhi,New Delhi,Silver
+569,Seller_0569,2023-10-30 09:12:20,Karnataka,Mysuru,Gold
+570,Seller_0570,2024-08-02 04:00:52,Telangana,Warangal,Silver
+571,Seller_0571,2024-03-21 17:31:03,Odisha,Bhubaneswar,Silver
+572,Seller_0572,2024-02-15 13:12:31,Delhi,New Delhi,Gold
+573,Seller_0573,2024-05-30 20:57:48,Punjab,Jalandhar,Platinum
+574,Seller_0574,2025-05-06 21:51:12,Madhya Pradesh,Bhopal,Gold
+575,Seller_0575,2023-08-01 15:50:31,Gujarat,Vadodara,Silver
+576,Seller_0576,2023-05-10 11:05:53,Madhya Pradesh,Bhopal,Gold
+577,Seller_0577,2025-04-18 07:38:05,Uttar Pradesh,Ghaziabad,Silver
+578,Seller_0578,2024-05-19 14:37:51,Madhya Pradesh,Bhopal,Silver
+579,Seller_0579,2024-10-18 07:14:25,Uttar Pradesh,Lucknow,Silver
+580,Seller_0580,2023-07-11 04:47:41,Kerala,Kozhikode,Silver
+581,Seller_0581,2022-10-23 18:26:54,Gujarat,Ahmedabad,Silver
+582,Seller_0582,2022-11-08 17:03:26,Odisha,Cuttack,Platinum
+583,Seller_0583,2022-06-05 23:20:05,Rajasthan,Jodhpur,Gold
+584,Seller_0584,2023-06-02 14:41:35,Punjab,Jalandhar,Gold
+585,Seller_0585,2022-02-06 11:31:22,Uttar Pradesh,Kanpur,Silver
+586,Seller_0586,2023-01-07 22:14:04,Karnataka,Mangaluru,Platinum
+587,Seller_0587,2022-12-17 22:02:00,Madhya Pradesh,Indore,Platinum
+588,Seller_0588,2024-03-24 21:01:20,Madhya Pradesh,Gwalior,Gold
+589,Seller_0589,2024-01-24 01:01:47,Karnataka,Mangaluru,Silver
+590,Seller_0590,2022-03-19 23:28:40,Odisha,Bhubaneswar,Silver
+591,Seller_0591,2023-02-21 00:23:35,Maharashtra,Nashik,Silver
+592,Seller_0592,2022-10-03 03:52:42,Kerala,Kozhikode,Silver
+593,Seller_0593,2023-08-08 10:35:01,West Bengal,Howrah,Silver
+594,Seller_0594,2023-07-10 18:28:39,Rajasthan,Udaipur,Platinum
+595,Seller_0595,2024-11-06 01:00:24,Telangana,Warangal,Silver
+596,Seller_0596,2025-03-04 00:02:24,Haryana,Faridabad,Silver
+597,Seller_0597,2023-03-26 12:00:11,Uttar Pradesh,Noida,Silver
+598,Seller_0598,2024-06-09 10:33:28,Karnataka,Mangaluru,Silver
+599,Seller_0599,2023-02-22 18:57:49,Haryana,Panipat,Silver
+600,Seller_0600,2024-05-19 17:00:15,Gujarat,Surat,Silver
+601,Seller_0601,2024-07-02 01:26:38,Odisha,Cuttack,Silver
+602,Seller_0602,2023-11-08 09:02:45,Uttar Pradesh,Kanpur,Gold
+603,Seller_0603,2025-04-28 05:10:45,West Bengal,Howrah,Platinum
+604,Seller_0604,2025-02-09 20:36:43,Haryana,Gurugram,Silver
+605,Seller_0605,2024-01-14 21:54:27,Gujarat,Surat,Silver
+606,Seller_0606,2022-04-23 16:06:56,Delhi,Delhi,Gold
+607,Seller_0607,2023-05-01 17:04:31,Punjab,Ludhiana,Silver
+608,Seller_0608,2022-07-05 19:01:05,Madhya Pradesh,Bhopal,Silver
+609,Seller_0609,2023-11-26 00:29:47,Delhi,New Delhi,Gold
+610,Seller_0610,2023-05-08 22:34:08,Uttar Pradesh,Ghaziabad,Silver
+611,Seller_0611,2024-05-30 10:48:33,West Bengal,Durgapur,Gold
+612,Seller_0612,2022-05-29 17:50:24,Rajasthan,Jaipur,Silver
+613,Seller_0613,2025-06-14 23:24:16,Haryana,Gurugram,Silver
+614,Seller_0614,2023-01-10 11:47:52,Kerala,Kozhikode,Silver
+615,Seller_0615,2022-12-08 20:30:04,Punjab,Amritsar,Gold
+616,Seller_0616,2024-09-21 15:07:09,Uttar Pradesh,Lucknow,Silver
+617,Seller_0617,2022-04-08 02:08:32,Odisha,Cuttack,Silver
+618,Seller_0618,2023-08-21 05:19:08,Karnataka,Mangaluru,Gold
+619,Seller_0619,2024-03-10 06:23:47,Kerala,Thiruvananthapuram,Silver
+620,Seller_0620,2023-11-30 11:55:05,Kerala,Kochi,Silver
+621,Seller_0621,2024-12-25 19:29:25,Kerala,Thiruvananthapuram,Gold
+622,Seller_0622,2023-04-22 22:55:34,Tamil Nadu,Madurai,Silver
+623,Seller_0623,2023-01-19 13:14:41,Uttar Pradesh,Lucknow,Gold
+624,Seller_0624,2023-03-10 07:03:01,Punjab,Amritsar,Gold
+625,Seller_0625,2022-09-08 13:57:58,Madhya Pradesh,Bhopal,Gold
+626,Seller_0626,2023-10-27 02:00:57,Madhya Pradesh,Indore,Silver
+627,Seller_0627,2022-04-08 16:17:49,Uttar Pradesh,Kanpur,Platinum
+628,Seller_0628,2022-10-11 01:08:09,Gujarat,Vadodara,Silver
+629,Seller_0629,2024-08-19 05:34:41,Tamil Nadu,Chennai,Gold
+630,Seller_0630,2023-03-21 10:42:22,Karnataka,Mysuru,Silver
+631,Seller_0631,2023-09-21 20:19:45,Kerala,Kochi,Silver
+632,Seller_0632,2023-05-09 19:07:21,Kerala,Kochi,Silver
+633,Seller_0633,2023-07-13 08:59:34,Uttar Pradesh,Noida,Platinum
+634,Seller_0634,2023-12-04 16:15:39,Gujarat,Surat,Platinum
+635,Seller_0635,2023-06-22 18:10:56,Madhya Pradesh,Indore,Silver
+636,Seller_0636,2023-11-30 10:16:07,Madhya Pradesh,Gwalior,Silver
+637,Seller_0637,2023-07-23 04:49:14,West Bengal,Kolkata,Gold
+638,Seller_0638,2024-08-01 06:54:58,Uttar Pradesh,Lucknow,Silver
+639,Seller_0639,2024-11-20 22:00:26,Tamil Nadu,Madurai,Silver
+640,Seller_0640,2022-01-17 17:01:57,Maharashtra,Pune,Gold
+641,Seller_0641,2022-02-21 00:49:12,Tamil Nadu,Madurai,Silver
+642,Seller_0642,2025-02-10 02:34:48,Odisha,Bhubaneswar,Platinum
+643,Seller_0643,2024-10-27 01:27:02,Madhya Pradesh,Gwalior,Silver
+644,Seller_0644,2024-08-12 03:32:46,Madhya Pradesh,Bhopal,Silver
+645,Seller_0645,2023-05-15 09:45:03,Delhi,New Delhi,Silver
+646,Seller_0646,2024-05-24 04:46:32,Madhya Pradesh,Bhopal,Gold
+647,Seller_0647,2024-12-07 18:41:53,Karnataka,Bengaluru,Silver
+648,Seller_0648,2023-05-05 16:03:19,Telangana,Hyderabad,Gold
+649,Seller_0649,2022-01-16 03:28:27,Uttar Pradesh,Noida,Silver
+650,Seller_0650,2024-10-14 23:18:21,Haryana,Gurugram,Gold
+651,Seller_0651,2022-04-19 00:09:55,Tamil Nadu,Chennai,Silver
+652,Seller_0652,2024-07-09 00:53:02,Telangana,Warangal,Silver
+653,Seller_0653,2022-04-26 13:58:18,Gujarat,Ahmedabad,Gold
+654,Seller_0654,2024-02-17 21:19:58,Maharashtra,Nagpur,Silver
+655,Seller_0655,2024-05-25 15:19:34,Karnataka,Mangaluru,Silver
+656,Seller_0656,2022-08-16 04:21:30,Punjab,Ludhiana,Gold
+657,Seller_0657,2024-09-12 02:11:31,Bihar,Gaya,Silver
+658,Seller_0658,2024-12-17 06:29:35,Tamil Nadu,Madurai,Gold
+659,Seller_0659,2024-03-23 09:12:35,Telangana,Warangal,Silver
+660,Seller_0660,2022-07-05 05:07:17,Punjab,Amritsar,Gold
+661,Seller_0661,2022-08-27 11:57:45,Maharashtra,Nagpur,Silver
+662,Seller_0662,2022-05-09 09:06:29,Delhi,Delhi,Silver
+663,Seller_0663,2024-01-07 14:54:17,Punjab,Jalandhar,Platinum
+664,Seller_0664,2023-08-28 04:05:18,Karnataka,Mysuru,Gold
+665,Seller_0665,2024-07-12 12:03:14,Karnataka,Mangaluru,Silver
+666,Seller_0666,2023-04-18 10:50:38,Haryana,Gurugram,Silver
+667,Seller_0667,2023-01-21 05:29:31,Delhi,Delhi,Gold
+668,Seller_0668,2023-10-01 06:08:41,Bihar,Patna,Silver
+669,Seller_0669,2022-02-25 00:57:49,Uttar Pradesh,Kanpur,Gold
+670,Seller_0670,2024-08-08 22:57:14,Punjab,Jalandhar,Gold
+671,Seller_0671,2022-10-30 01:37:21,Delhi,New Delhi,Silver
+672,Seller_0672,2025-06-11 09:08:27,Karnataka,Mysuru,Silver
+673,Seller_0673,2022-06-13 18:42:20,Karnataka,Bengaluru,Gold
+674,Seller_0674,2023-06-08 09:30:00,Telangana,Hyderabad,Silver
+675,Seller_0675,2024-12-29 05:30:26,Madhya Pradesh,Indore,Silver
+676,Seller_0676,2022-01-24 01:33:45,Bihar,Patna,Platinum
+677,Seller_0677,2024-04-01 02:04:02,Punjab,Ludhiana,Silver
+678,Seller_0678,2022-12-20 16:49:58,Haryana,Gurugram,Gold
+679,Seller_0679,2022-03-13 05:09:01,Haryana,Gurugram,Silver
+680,Seller_0680,2025-04-27 17:18:27,Punjab,Jalandhar,Silver
+681,Seller_0681,2025-06-23 01:21:48,Odisha,Bhubaneswar,Silver
+682,Seller_0682,2023-02-24 23:27:50,Kerala,Thiruvananthapuram,Silver
+683,Seller_0683,2022-05-03 04:14:46,Maharashtra,Pune,Silver
+684,Seller_0684,2023-09-09 23:41:19,Haryana,Faridabad,Silver
+685,Seller_0685,2022-09-27 13:20:43,Delhi,New Delhi,Gold
+686,Seller_0686,2025-04-13 16:35:29,Maharashtra,Mumbai,Silver
+687,Seller_0687,2024-11-03 00:18:13,Delhi,New Delhi,Silver
+688,Seller_0688,2022-01-23 10:59:29,Gujarat,Ahmedabad,Silver
+689,Seller_0689,2023-04-28 10:12:37,Karnataka,Bengaluru,Silver
+690,Seller_0690,2024-09-11 23:45:40,Madhya Pradesh,Bhopal,Silver
+691,Seller_0691,2023-07-13 04:16:55,Telangana,Warangal,Silver
+692,Seller_0692,2022-10-28 09:46:16,Haryana,Faridabad,Silver
+693,Seller_0693,2025-05-04 05:40:10,Madhya Pradesh,Indore,Silver
+694,Seller_0694,2025-06-12 22:43:14,Madhya Pradesh,Gwalior,Silver
+695,Seller_0695,2024-08-03 19:29:31,Madhya Pradesh,Bhopal,Gold
+696,Seller_0696,2023-08-22 15:12:09,Kerala,Kochi,Silver
+697,Seller_0697,2025-04-06 23:09:22,Maharashtra,Nagpur,Silver
+698,Seller_0698,2022-04-01 00:45:48,Delhi,New Delhi,Gold
+699,Seller_0699,2023-04-28 02:39:24,Rajasthan,Jaipur,Silver
+700,Seller_0700,2023-08-27 23:16:05,Gujarat,Surat,Gold
+701,Seller_0701,2024-03-10 06:08:14,Tamil Nadu,Madurai,Silver
+702,Seller_0702,2023-01-17 22:02:08,Madhya Pradesh,Gwalior,Silver
+703,Seller_0703,2025-06-02 20:51:23,Uttar Pradesh,Kanpur,Silver
+704,Seller_0704,2024-06-10 23:13:52,Maharashtra,Nashik,Silver
+705,Seller_0705,2025-05-04 00:29:17,Haryana,Panipat,Gold
+706,Seller_0706,2025-03-03 06:46:44,Bihar,Gaya,Silver
+707,Seller_0707,2023-02-23 12:20:46,Haryana,Faridabad,Gold
+708,Seller_0708,2023-04-26 01:41:13,Telangana,Hyderabad,Silver
+709,Seller_0709,2025-04-05 21:14:36,Tamil Nadu,Chennai,Silver
+710,Seller_0710,2022-05-05 01:00:07,Rajasthan,Jaipur,Silver
+711,Seller_0711,2024-08-14 14:11:31,Uttar Pradesh,Lucknow,Silver
+712,Seller_0712,2022-07-07 03:36:04,Haryana,Faridabad,Silver
+713,Seller_0713,2022-04-19 14:47:31,Rajasthan,Jodhpur,Gold
+714,Seller_0714,2024-04-05 04:55:55,Tamil Nadu,Coimbatore,Gold
+715,Seller_0715,2024-05-31 01:25:17,Madhya Pradesh,Bhopal,Silver
+716,Seller_0716,2024-07-28 12:03:31,Uttar Pradesh,Noida,Gold
+717,Seller_0717,2022-08-29 20:10:35,Rajasthan,Jodhpur,Platinum
+718,Seller_0718,2023-03-17 09:25:43,Telangana,Hyderabad,Gold
+719,Seller_0719,2023-08-23 00:49:53,Delhi,Delhi,Silver
+720,Seller_0720,2025-03-03 07:54:24,Karnataka,Mysuru,Gold
+721,Seller_0721,2023-11-27 17:43:14,Delhi,Delhi,Silver
+722,Seller_0722,2024-03-15 02:01:03,Tamil Nadu,Chennai,Platinum
+723,Seller_0723,2025-06-24 12:19:52,Maharashtra,Pune,Silver
+724,Seller_0724,2022-02-25 10:44:51,Karnataka,Mysuru,Silver
+725,Seller_0725,2022-11-20 11:56:36,Gujarat,Surat,Gold
+726,Seller_0726,2024-10-16 19:32:49,Telangana,Hyderabad,Silver
+727,Seller_0727,2024-06-09 18:07:59,Gujarat,Vadodara,Platinum
+728,Seller_0728,2023-09-11 07:57:23,Kerala,Kochi,Platinum
+729,Seller_0729,2022-07-17 12:38:38,Uttar Pradesh,Ghaziabad,Gold
+730,Seller_0730,2023-08-05 21:54:43,Punjab,Ludhiana,Silver
+731,Seller_0731,2024-02-09 01:31:49,Karnataka,Mangaluru,Gold
+732,Seller_0732,2025-03-08 09:22:58,Gujarat,Vadodara,Silver
+733,Seller_0733,2022-05-10 11:19:21,Haryana,Panipat,Silver
+734,Seller_0734,2022-10-31 21:30:29,Gujarat,Surat,Gold
+735,Seller_0735,2024-02-05 14:09:00,Rajasthan,Udaipur,Silver
+736,Seller_0736,2025-02-25 09:34:03,Delhi,New Delhi,Silver
+737,Seller_0737,2023-03-16 19:03:30,Rajasthan,Udaipur,Platinum
+738,Seller_0738,2022-11-23 02:38:31,Kerala,Thiruvananthapuram,Silver
+739,Seller_0739,2025-03-14 02:16:52,Karnataka,Bengaluru,Silver
+740,Seller_0740,2023-12-15 23:45:18,Karnataka,Mangaluru,Platinum
+741,Seller_0741,2024-04-27 04:00:32,Kerala,Kozhikode,Silver
+742,Seller_0742,2022-11-23 11:32:50,Tamil Nadu,Coimbatore,Gold
+743,Seller_0743,2022-05-19 07:40:31,Rajasthan,Jodhpur,Platinum
+744,Seller_0744,2023-02-07 22:06:21,West Bengal,Kolkata,Platinum
+745,Seller_0745,2025-03-10 20:47:18,Haryana,Gurugram,Gold
+746,Seller_0746,2023-01-10 20:12:25,Bihar,Patna,Silver
+747,Seller_0747,2024-07-23 05:18:35,Delhi,New Delhi,Silver
+748,Seller_0748,2022-05-12 11:43:09,Karnataka,Mangaluru,Gold
+749,Seller_0749,2023-09-20 02:31:29,Tamil Nadu,Madurai,Gold
+750,Seller_0750,2025-05-14 04:24:22,Punjab,Jalandhar,Silver
+751,Seller_0751,2022-12-04 02:15:00,Haryana,Panipat,Silver
+752,Seller_0752,2023-06-13 16:09:40,Rajasthan,Jaipur,Silver
+753,Seller_0753,2022-11-26 17:13:09,Delhi,Delhi,Silver
+754,Seller_0754,2025-03-15 13:49:32,Punjab,Amritsar,Gold
+755,Seller_0755,2022-07-01 02:44:05,Rajasthan,Jaipur,Silver
+756,Seller_0756,2023-01-24 00:01:50,Gujarat,Vadodara,Platinum
+757,Seller_0757,2024-01-07 13:47:35,Punjab,Ludhiana,Gold
+758,Seller_0758,2024-04-20 20:15:34,Kerala,Kozhikode,Silver
+759,Seller_0759,2024-02-09 16:22:48,Odisha,Bhubaneswar,Gold
+760,Seller_0760,2022-11-13 17:13:55,Tamil Nadu,Chennai,Silver
+761,Seller_0761,2022-03-17 03:17:58,Delhi,Delhi,Silver
+762,Seller_0762,2022-12-28 14:03:49,Madhya Pradesh,Gwalior,Gold
+763,Seller_0763,2024-03-10 10:01:30,Odisha,Cuttack,Gold
+764,Seller_0764,2022-02-02 22:11:04,Uttar Pradesh,Noida,Gold
+765,Seller_0765,2025-04-10 07:56:11,Uttar Pradesh,Kanpur,Silver
+766,Seller_0766,2023-02-09 07:33:21,Delhi,Delhi,Silver
+767,Seller_0767,2023-12-09 16:30:26,Punjab,Amritsar,Gold
+768,Seller_0768,2022-01-25 04:36:52,Rajasthan,Udaipur,Silver
+769,Seller_0769,2023-03-25 21:41:24,Tamil Nadu,Madurai,Silver
+770,Seller_0770,2023-09-23 19:50:22,Bihar,Gaya,Silver
+771,Seller_0771,2025-03-12 20:31:35,Uttar Pradesh,Ghaziabad,Gold
+772,Seller_0772,2022-09-04 18:15:39,Tamil Nadu,Chennai,Silver
+773,Seller_0773,2022-10-19 23:33:11,Uttar Pradesh,Noida,Gold
+774,Seller_0774,2024-12-12 17:06:43,Gujarat,Ahmedabad,Platinum
+775,Seller_0775,2022-02-23 05:48:28,Rajasthan,Udaipur,Silver
+776,Seller_0776,2024-06-27 14:20:06,Gujarat,Vadodara,Silver
+777,Seller_0777,2024-03-20 18:10:54,Haryana,Panipat,Silver
+778,Seller_0778,2024-03-02 14:07:26,Uttar Pradesh,Ghaziabad,Gold
+779,Seller_0779,2024-05-10 00:15:06,Madhya Pradesh,Indore,Silver
+780,Seller_0780,2023-03-09 23:02:33,Madhya Pradesh,Gwalior,Silver
+781,Seller_0781,2023-07-01 15:37:38,Gujarat,Surat,Silver
+782,Seller_0782,2022-08-13 21:47:33,Kerala,Kozhikode,Gold
+783,Seller_0783,2023-11-03 11:33:33,Odisha,Bhubaneswar,Silver
+784,Seller_0784,2024-07-03 03:21:51,Madhya Pradesh,Gwalior,Gold
+785,Seller_0785,2024-09-09 23:14:17,Uttar Pradesh,Lucknow,Platinum
+786,Seller_0786,2023-07-15 14:40:28,Delhi,New Delhi,Silver
+787,Seller_0787,2025-05-03 01:25:29,Gujarat,Ahmedabad,Gold
+788,Seller_0788,2023-10-16 05:06:19,Haryana,Panipat,Silver
+789,Seller_0789,2024-03-25 10:07:25,Bihar,Gaya,Gold
+790,Seller_0790,2024-10-28 19:32:56,Bihar,Patna,Gold
+791,Seller_0791,2025-05-09 17:42:24,Maharashtra,Nashik,Gold
+792,Seller_0792,2023-08-17 05:37:08,Odisha,Cuttack,Silver
+793,Seller_0793,2025-06-15 20:43:51,Punjab,Amritsar,Silver
+794,Seller_0794,2025-03-08 23:18:02,Rajasthan,Jaipur,Silver
+795,Seller_0795,2023-07-05 22:57:15,Madhya Pradesh,Gwalior,Silver
+796,Seller_0796,2024-08-16 06:36:48,Madhya Pradesh,Bhopal,Silver
+797,Seller_0797,2022-05-06 15:46:00,Punjab,Jalandhar,Silver
+798,Seller_0798,2023-06-21 11:15:11,Karnataka,Mysuru,Silver
+799,Seller_0799,2024-02-10 13:07:01,Haryana,Panipat,Silver
+800,Seller_0800,2023-07-20 04:00:19,West Bengal,Howrah,Gold
